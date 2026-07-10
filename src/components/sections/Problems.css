@@ -1,0 +1,43 @@
+.problems__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.problems__card {
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+}
+
+.problems__icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 107, 214, 0.1);
+  color: var(--color-accent-3);
+  margin-bottom: var(--space-4);
+}
+
+.problems__card h3 {
+  font-size: 1.05rem;
+  margin-bottom: var(--space-2);
+}
+
+.problems__card p {
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 900px) {
+  .problems__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .problems__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,103 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding-block: var(--space-5);
+  transition: background var(--transition-base), padding var(--transition-base), border-color var(--transition-base);
+  border-bottom: 1px solid transparent;
+}
+
+.header--scrolled {
+  background: rgba(6, 7, 13, 0.75);
+  backdrop-filter: blur(12px);
+  padding-block: var(--space-3);
+  border-color: var(--color-border);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.header__brand {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.header__nav a:not(.btn) {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.header__nav a:not(.btn):hover {
+  color: var(--color-text);
+}
+
+.header__toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  width: 28px;
+  z-index: 101;
+}
+
+.header__toggle span {
+  height: 2px;
+  background: var(--color-text);
+  border-radius: 2px;
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+@media (max-width: 900px) {
+  .header__toggle {
+    display: flex;
+  }
+
+  .header__nav {
+    position: fixed;
+    inset: 0 0 0 30%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: var(--space-6);
+    padding: var(--space-8);
+    background: var(--color-bg-elevated);
+    border-left: 1px solid var(--color-border);
+    transform: translateX(100%);
+    transition: transform var(--transition-base);
+  }
+
+  .header__nav--open {
+    transform: translateX(0);
+  }
+
+  .header__nav a:not(.btn) {
+    font-size: 1.2rem;
+  }
+
+  .header__nav-cta {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .header__toggle--open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .header__toggle--open span:nth-child(2) {
+    opacity: 0;
+  }
+  .header__toggle--open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+}

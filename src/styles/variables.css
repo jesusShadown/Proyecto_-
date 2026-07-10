@@ -1,0 +1,74 @@
+/*
+  Design tokens — Automatiza360
+  Cambia estos valores para retocar todo el look & feel de la landing
+  desde un único sitio (color, tipografía, espaciado, radios, sombras).
+*/
+:root {
+  /* ---- Color: fondo ---- */
+  --color-bg: #06070d;
+  --color-bg-elevated: #0b0d17;
+  --color-surface: rgba(255, 255, 255, 0.045);
+  --color-surface-hover: rgba(255, 255, 255, 0.075);
+  --color-border: rgba(255, 255, 255, 0.09);
+  --color-border-strong: rgba(255, 255, 255, 0.16);
+
+  /* ---- Color: texto ---- */
+  --color-text: #f5f6fb;
+  --color-text-muted: #a3a7ba;
+  --color-text-faint: #6b6f82;
+
+  /* ---- Color: marca / acento ---- */
+  --color-accent-1: #7c5cff; /* violeta */
+  --color-accent-2: #22d3ee; /* cian */
+  --color-accent-3: #ff6bd6; /* magenta, uso puntual */
+  --gradient-brand: linear-gradient(135deg, var(--color-accent-1) 0%, var(--color-accent-2) 100%);
+  --gradient-brand-soft: linear-gradient(135deg, rgba(124, 92, 255, 0.18) 0%, rgba(34, 211, 238, 0.12) 100%);
+
+  /* ---- Estado ---- */
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+
+  /* ---- Tipografía ---- */
+  --font-heading: "Sora", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --fs-display: clamp(2.6rem, 5.2vw, 4.4rem);
+  --fs-h2: clamp(2rem, 3.4vw, 2.75rem);
+  --fs-h3: clamp(1.25rem, 1.8vw, 1.5rem);
+  --fs-lead: clamp(1.1rem, 1.6vw, 1.3rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+
+  /* ---- Espaciado (escala de 4px) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  /* ---- Layout ---- */
+  --container-width: 1180px;
+  --container-padding: clamp(1.25rem, 4vw, 2.5rem);
+  --section-padding-y: clamp(4rem, 9vw, 7rem);
+
+  /* ---- Forma ---- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* ---- Sombra / brillo ---- */
+  --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 60px rgba(124, 92, 255, 0.25);
+  --shadow-button: 0 8px 24px rgba(124, 92, 255, 0.35);
+
+  /* ---- Transición ---- */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 0.2s var(--ease);
+  --transition-base: 0.35s var(--ease);
+}
