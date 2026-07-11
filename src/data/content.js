@@ -6,7 +6,7 @@ export const BOOKING_URL = "#reserva"; // sustituye por tu enlace real (Calendly
 export const nav = {
   brand: "Automatiza360",
   links: [
-    { label: "Beneficios", href: "#beneficios" },
+    { label: "pruevbas", href: "#beneficios" },
     { label: "Cómo funciona", href: "#como-funciona" },
     { label: "Casos de uso", href: "#casos-de-uso" },
     { label: "Testimonios", href: "#testimonios" },
